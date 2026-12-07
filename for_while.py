@@ -49,24 +49,24 @@
 
 
 # print(1 + 2+3 +4 +5)
-total = 0
-for i in range(1,6):
-    total += i
-print(total)
+# total = 0
+# for i in range(1,6):
+#     total += i
+# print(total)
 
 
-#найти факториал числа
+# #найти факториал числа
 
-n = int(input("Введите число"))
-total = 1
-for i in range(n):
-    i+=1
-    total *= i
-    print(total)
-print(total)
+# n = int(input("Введите число"))
+# total = 1
+# for i in range(n):
+#     i+=1
+#     total *= i
+#     print(total)
+# print(total)
 
 
-import random
-print(random.randint(1, 10))
-for i in range(100):
+# import random
+# print(random.randint(1, 10))
+# for i in range(100):
     
